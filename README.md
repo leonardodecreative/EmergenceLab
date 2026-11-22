@@ -2,6 +2,8 @@
 
 Experimental research into adaptive, history-dependent, self-organizing node systems.
 
+> **New to Emergence Lab?** Start with the [public research update](./docs/PUBLIC-RESEARCH-UPDATE-2026-10-26.md) for findings and limitations, and the [architecture and provenance record](./docs/provenance/2026-09-03/PROVENANCE_RECORD.md) for the proposed node structure and historical lineage. The browser simulator and visual interfaces are research and demonstration artifacts; see their documented limitations before drawing conclusions about current mechanisms.
+
 ## Canonical node architecture
 
 ```text
