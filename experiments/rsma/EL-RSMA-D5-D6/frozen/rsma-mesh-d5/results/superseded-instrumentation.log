@@ -1,0 +1,5 @@
+42 peer_on_retained primary [('1', 41), ('2', 38)]
+42 peer_on_reset primary [('1', 40), ('2', 40)]
+42 peer_off_retained primary [('1', 41), ('2', 47)]
+42 peer_off_reset primary [('1', 40), ('2', 40)]
+251 peer_on_retained primary [('1', 41), ('2', 45)]

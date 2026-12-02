@@ -1,0 +1,10 @@
+{
+  "exact_observer_logit_parity": true,
+  "parity_prompts": 10,
+  "prompts": 45,
+  "checkpoint": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "torch": "2.6.0+cpu",
+  "transformers": "4.51.3",
+  "dataset_sha256": "df638a0821ee22b239aa9bafdc5c3ef6970fdff912f926701cccab2e7ed1dbf2"
+}

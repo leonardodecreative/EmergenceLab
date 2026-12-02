@@ -1,0 +1,35 @@
+Passed hashes for 48 frozen files.
+Replaying D5.
+42 peer_on_retained primary [('1', 41), ('2', 38)]
+42 peer_on_reset primary [('1', 40), ('2', 40)]
+42 peer_off_retained primary [('1', 41), ('2', 47)]
+42 peer_off_reset primary [('1', 40), ('2', 40)]
+251 peer_on_retained primary [('1', 41), ('2', 45)]
+251 peer_on_reset primary [('1', 40), ('2', 40)]
+251 peer_off_retained primary [('1', 40), ('2', 46)]
+251 peer_off_reset primary [('1', 40), ('2', 40)]
+777 peer_on_retained primary [('1', 39), ('2', 44)]
+777 peer_on_reset primary [('1', 40), ('2', 40)]
+777 peer_off_retained primary [('1', 36), ('2', 42)]
+777 peer_off_reset primary [('1', 40), ('2', 40)]
+Replaying D6.
+42 peer_on oldest {'Y': (45, 9), 'X': (20, 4), 'X_state': (20, 5), 'combined': (38, 2)} fresh pickups=0 fresh X=0
+42 peer_on newest {'Y': (45, 9), 'X': (20, 4), 'X_state': (20, 5), 'combined': (38, 2)} fresh pickups=120 fresh X=0
+42 peer_off oldest {'Y': (45, 7), 'X': (20, 0), 'X_state': (20, 4), 'combined': (47, 9)} fresh pickups=0 fresh X=0
+42 peer_off newest {'Y': (45, 7), 'X': (20, 0), 'X_state': (20, 5), 'combined': (47, 9)} fresh pickups=120 fresh X=0
+251 peer_on oldest {'Y': (43, 5), 'X': (20, 2), 'X_state': (20, 0), 'combined': (45, 6)} fresh pickups=0 fresh X=0
+251 peer_on newest {'Y': (43, 5), 'X': (20, 2), 'X_state': (20, 0), 'combined': (45, 6)} fresh pickups=120 fresh X=0
+251 peer_off oldest {'Y': (45, 7), 'X': (20, 1), 'X_state': (20, 2), 'combined': (46, 8)} fresh pickups=0 fresh X=0
+251 peer_off newest {'Y': (45, 7), 'X': (20, 1), 'X_state': (20, 2), 'combined': (46, 8)} fresh pickups=120 fresh X=0
+777 peer_on oldest {'Y': (42, 5), 'X': (20, 2), 'X_state': (20, 3), 'combined': (44, 7)} fresh pickups=0 fresh X=0
+777 peer_on newest {'Y': (42, 5), 'X': (41, 6), 'X_state': (39, 5), 'combined': (45, 7)} fresh pickups=120 fresh X=60
+777 peer_off oldest {'Y': (45, 7), 'X': (20, 2), 'X_state': (20, 3), 'combined': (42, 6)} fresh pickups=0 fresh X=0
+777 peer_off newest {'Y': (45, 7), 'X': (41, 6), 'X_state': (39, 5), 'combined': (46, 8)} fresh pickups=120 fresh X=60
+Passed byte-identical JSON: rsma-mesh-d5/results/scores.json
+Passed byte-identical JSON: rsma-mesh-d5/results/x-audit.json
+Passed byte-identical JSON: rsma-mesh-d6/results/scores.json
+Passed byte-identical JSON: RSMA_D5_Pickup_Eligibility_Audit.json
+Passed exact feature arrays: rsma-mesh-d5/results/features.npz
+Passed exact feature arrays: rsma-mesh-d6/results/features.npz
+Passed exact decompressed trace journal: rsma-mesh-d5/results/trace-evidence.jsonl.gz
+Passed exact decompressed trace journal: rsma-mesh-d6/results/trace-evidence.jsonl.gz
