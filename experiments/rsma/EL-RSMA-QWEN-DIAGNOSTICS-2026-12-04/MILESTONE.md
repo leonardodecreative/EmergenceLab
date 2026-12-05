@@ -104,7 +104,7 @@ Retained RSMA improved goal-swap pairs over zero gain and Reset, but neither pol
 
 ## Addendum 2: Four-Call Active Write-Back Capacity Stress Test (2026-12-05)
 
-**Evidence Archive:** `RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip` (committed at `e0c3001`)
+**Evidence Archive:** [Four-call stress test ZIP](RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip) · [SHA-256 manifest](SHA256SUMS)
 
 **Setup:** 4-call sequential state-tracking test on the same 80 layouts (40 train / 40 held-out), pinned Qwen2.5-1.5B-Instruct weights, and seeds `42`, `251`, `777`. Call 1 gives the goal and map; Calls 2 and 3 are intervening distractor updates (evicting Call 1 from a 2-step FIFO); Call 4 is goal-blind. Active write-back injects at the locked **20% Layer 20 residual norm budget** (matched within `0.185%` across arms), grading Qwen's unrestricted generated first token. Native RSMA laws unchanged.
 

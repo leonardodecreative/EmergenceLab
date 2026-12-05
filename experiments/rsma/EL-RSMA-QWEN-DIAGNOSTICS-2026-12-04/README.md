@@ -8,6 +8,8 @@
 | Game 1: isolate the input and handoff effects | [Encoding audit](RSMA_Qwen_Encoding_Audit.zip), [funnel optimization](RSMA_Qwen_Funnel_Optimization.zip), [collision trace](RSMA_Retained_Prefix_Collision_Trace.zip), [newest-first ablation](RSMA_Z2_Newest_First_Handoff_Ablation.zip) |
 | Games 1 and 2: matched tick-24 readouts and ground-truth route scoring | [Settled readout and route scoring](RSMA_Qwen_Settled_Readout_and_Route_Scoring.zip) |
 | Game 3: independent Call 1 and Call 2, strict paired and layout scoring | [Persistent memory evidence](RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip) |
+| Active write-back: two-call pilot and four-call stress test | [Two-call evidence](RSMA_Qwen_Active_Write_Back_Evidence.zip), [four-call evidence](RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip) |
+| Four-call diagnostic: matched 24-channel controls and train-only gain tuning | [Funnel and gain evidence](RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip) |
 
 Download the ZIPs and manifest into one directory, then run `sha256sum -c SHA256SUMS`. The ZIPs contain the run records, synthetic route fixtures, and replay sources; no model weights are included. The settled replay references the earlier ZIPs listed above. The original D5 checkpoint is separate and unchanged.
 
