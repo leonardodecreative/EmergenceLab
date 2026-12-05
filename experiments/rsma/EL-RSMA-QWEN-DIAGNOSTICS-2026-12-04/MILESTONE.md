@@ -78,3 +78,24 @@ Tested whether locked RSMA (`Fix 1+2 · Retained · Tick 24`) carries Call 1's g
 - **What is established:** The 24-channel input funnel is no longer a primary bottleneck (`169/240`), `Z₂` trace-selection priority is a verified causal control knob governing `X` preservation vs. overwriting, and read-only RSMA carries non-zero prior-goal state across separate LLM calls.
 - **What is not established:** Read-only RSMA does not beat a plain raw-activation buffer on frozen Layer 20 probes, nor does it correct Qwen's single-pass reasoning errors.
 - **Next Phase:** Retire passive read-only Layer 20 eavesdropping on this fixture and move to **active write-back / closed-loop steering** or a **higher-ceiling stateful task** where persistent mesh dynamics can be evaluated beyond passive quadratic probing.
+
+---
+
+## Addendum: Active Write-Back (Two-Call Closed-Loop)
+
+**Date:** December 4, 2026  
+**Scope:** Actual unrestricted greedy first-token outputs from pinned Qwen on the same 40 held-out Game 3 layouts, with 240 route branches, 80 goal-swap closure pairs and 40 strict layouts. The intervention adds one gated residual at the last prompt position after zero-based Qwen Layer 20. The Fix 1+2 adapter, shared mesh projection, buffer projection and gain used training layouts only. Native RSMA laws and Qwen weights remained unchanged; newest-first uses only the already-native pickup priority setting in its experimental arm.
+
+**Injection budget:** The same per-prompt L2 target was 20% of the unmodified Layer 20 residual norm in every active arm. The largest realized spread between arms was 0.191835% of that common budget (≤0.192%); this is a max spread, not a statistical variance. Mean KL is unhooked-to-injected next-token KL, in nats. Mesh ranges span seeds 42, 251 and 777.
+
+| Write-back arm | Correct routes / 240 | Goal-swap pairs / 80 | Strict layouts / 40 | Valid route letters | Mean KL (nats) |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Zero gain (bit-for-bit unhooked parity) | 0 | 0 | 0 | 0% | 0.000 |
+| Reset mesh | 62–66 | 0 | 0 | 100% | 1.935–1.947 |
+| Retained RSMA, oldest-first Z₂ | 69–81 | 6–9 | 0 | 100% | 1.969–1.979 |
+| Retained RSMA, newest-first Z₂ | 69–82 | 7–9 | 0 | 100% | 1.966–1.982 |
+| Plain raw buffer | 87 | 11 | 1 | 100% | 1.854 |
+
+Retained RSMA improved goal-swap pairs over zero gain and Reset, but neither policy passed a strict layout. Newest-first passed two more pairs at seed 251 and tied on pairs at the other two seeds. The raw buffer led on all three accuracy measures and had the lowest active KL. Zero gain emitted “Based” on these status-only prompts; formatting here measures valid first-token route letters, not free-form coherence.
+
+**Evidence:** [Active write-back archive](RSMA_Qwen_Active_Write_Back_Evidence.zip) · [SHA-256 manifest](SHA256SUMS)
