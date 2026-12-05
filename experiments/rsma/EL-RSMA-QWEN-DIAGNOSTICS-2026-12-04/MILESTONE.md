@@ -99,3 +99,22 @@ Tested whether locked RSMA (`Fix 1+2 · Retained · Tick 24`) carries Call 1's g
 Retained RSMA improved goal-swap pairs over zero gain and Reset, but neither policy passed a strict layout. Newest-first passed two more pairs at seed 251 and tied on pairs at the other two seeds. The raw buffer led on all three accuracy measures and had the lowest active KL. Zero gain emitted “Based” on these status-only prompts; formatting here measures valid first-token route letters, not free-form coherence.
 
 **Evidence:** [Active write-back archive](RSMA_Qwen_Active_Write_Back_Evidence.zip) · [SHA-256 manifest](SHA256SUMS)
+
+---
+
+## Addendum 2: Four-Call Active Write-Back Capacity Stress Test (2026-12-05)
+
+**Evidence Archive:** `RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip` (committed at `e0c3001`)
+
+**Setup:** 4-call sequential state-tracking test on the same 80 layouts (40 train / 40 held-out), pinned Qwen2.5-1.5B-Instruct weights, and seeds `42`, `251`, `777`. Call 1 gives the goal and map; Calls 2 and 3 are intervening distractor updates (evicting Call 1 from a 2-step FIFO); Call 4 is goal-blind. Active write-back injects at the locked **20% Layer 20 residual norm budget** (matched within `0.185%` across arms), grading Qwen's unrestricted generated first token. Native RSMA laws unchanged.
+
+| Call 4 Write-Back Arm | Correct Routes (/240) | Goal-Swap Pairs (/80) | Strict Layouts (/40) | Valid Letters | Mean KL (nats) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Zero gain (bit-for-bit parity) | 0 | 0 | 0 | 0% | 0.000 |
+| Reset mesh | 62 | 0 | 0 | 100% | 1.933–1.954 |
+| Bounded 2-step raw FIFO | 73 | 0 | 0 | 100% | 1.956 |
+| Retained RSMA, oldest-first Z₂ | 73–80 | 7 | 0 | 100% | 1.919–1.950 |
+| Retained RSMA, newest-first Z₂ | 78–86 | 6–9 | 0 | 100% | 1.886–1.944 |
+| **Full-history 4-step raw buffer** | **109** | **14** | **2** | **100%** | **1.838** |
+
+**Key Takeaway:** Both retained RSMA arms survived two intervening distractor calls and cleanly separated from the bounded 2-step raw FIFO on goal-swap pairs (`6–9` vs. `0`, with byte-identical FIFO logits on opposite goals). Every Call-1 trace already consolidated into `X` survived to Call 4 despite zero remaining in `Y`. Full-history uncompressed 4-step raw storage remains the upper-bound ceiling (`109` routes, `14` pairs, `2` strict layouts).
