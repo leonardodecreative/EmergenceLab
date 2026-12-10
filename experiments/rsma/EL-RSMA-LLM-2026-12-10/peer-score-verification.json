@@ -1,0 +1,67 @@
+{
+  "archive_sha256": "e387a541b4f94297f22aea0f2bc7b27bced0416a8d73acdaa0aca4701d94156b",
+  "manifest_members_verified": 94,
+  "scores_recomputed_from_tokens_and_targets": {
+    "A": [
+      0,
+      0,
+      0
+    ],
+    "B": [
+      80,
+      7,
+      0
+    ],
+    "D-O": [
+      66,
+      1,
+      0
+    ],
+    "D-N": [
+      76,
+      10,
+      1
+    ],
+    "E-O": [
+      65,
+      3,
+      0
+    ],
+    "E-N": [
+      74,
+      8,
+      0
+    ],
+    "D-O-R": [
+      63,
+      2,
+      0
+    ],
+    "D-N-R": [
+      79,
+      12,
+      1
+    ],
+    "E-O-R": [
+      67,
+      5,
+      0
+    ],
+    "E-N-R": [
+      72,
+      8,
+      0
+    ]
+  },
+  "source_archive_hash_matches_in_workspace": {
+    "EL-RSMA-B14_R0_Evidence.zip": true,
+    "RSMA_Theta_Full_Peer_Audit.zip": true,
+    "RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip": true,
+    "RSMA_Qwen_Active_Write_Back_Evidence.zip": true,
+    "RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip": true,
+    "RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip": true,
+    "RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip": true,
+    "EL-RSMA-B13_R0_Evidence.zip": true
+  },
+  "scope": "Saved evidence integrity and score arithmetic only; no fresh inference or raw tensor verification."
+}

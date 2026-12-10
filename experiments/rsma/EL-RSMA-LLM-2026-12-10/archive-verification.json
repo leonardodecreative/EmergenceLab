@@ -1,0 +1,112 @@
+{
+  "scope": "Local archived bytes and embedded manifest members; no new model inference. B13 summary regenerated with exact logical JSON match in Python 3.13.5 / NumPy 2.3.5.",
+  "archives": {
+    "RSMA_Open_Weights_Behavioral_Smoke.zip": {
+      "sha256": "6cd19c840564f323481e4a97aa66be5a962a0de1079357848f67741e2bdbd688",
+      "bytes": 54039,
+      "zip_members": 31,
+      "member_hashes_verified": 30,
+      "manifest_paths": [
+        "RSMA_Open_Weights_Behavioral_Smoke/SHA256SUMS"
+      ]
+    },
+    "RSMA_Open_Model_Receiver_Comparison.zip": {
+      "sha256": "2351137b99b1eac70143c3a4bb7a81e227a2d148255244bb9921ea25297afa69",
+      "bytes": 211534,
+      "zip_members": 54,
+      "member_hashes_verified": 53,
+      "manifest_paths": [
+        "RSMA_Receiver_Comparison/SHA256SUMS"
+      ]
+    },
+    "RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip": {
+      "sha256": "929ba6a1b9ef75f7e7d94c0f6d2d433017ee2d8f0fba12d35caa6af7c64d7f7f",
+      "bytes": 284553,
+      "zip_members": 194,
+      "member_hashes_verified": 193,
+      "manifest_paths": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    "RSMA_B12_CAPTURE_001_R1_Evidence.zip": {
+      "sha256": "74cf55b352484c2ebc0ac560186fc7307139654b31b677ed38cd20d05e14e755",
+      "bytes": 938040,
+      "zip_members": 15,
+      "member_hashes_verified": 14,
+      "manifest_paths": [
+        "SHA256SUMS"
+      ]
+    },
+    "RSMA_B12_Offline_Qualification_Evidence.zip": {
+      "sha256": "715628092868dfc8e5759905a7f594885f8e0d882af0b25e9de9b2122bbefe5b",
+      "bytes": 301733,
+      "zip_members": 10,
+      "member_hashes_verified": 8,
+      "manifest_paths": [
+        "RSMA_B12_qualification/SHA256SUMS"
+      ]
+    },
+    "EL-RSMA-B13_R0_Evidence.zip": {
+      "sha256": "5c63e269aef402e7e096695dc8499ec0390fbb46e50057f065a1b69fea83def1",
+      "bytes": 9977694,
+      "zip_members": 33,
+      "member_hashes_verified": 32,
+      "manifest_paths": [
+        "SHA256SUMS"
+      ],
+      "predecessor_hashes_verified": {
+        "RSMA_B12_Offline_Qualification_Evidence.zip": "715628092868dfc8e5759905a7f594885f8e0d882af0b25e9de9b2122bbefe5b",
+        "RSMA_B12_CAPTURE_001_R1_Evidence.zip": "74cf55b352484c2ebc0ac560186fc7307139654b31b677ed38cd20d05e14e755",
+        "RSMA_Open_Model_Receiver_Comparison.zip": "2351137b99b1eac70143c3a4bb7a81e227a2d148255244bb9921ea25297afa69",
+        "RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip": "5fe4cc194bc11cf460c23b2b78fe1dbdc69400b8242d3c2e1e2eb022783aff4c",
+        "RSMA_Open_Weights_Behavioral_Smoke.zip": "6cd19c840564f323481e4a97aa66be5a962a0de1079357848f67741e2bdbd688"
+      }
+    },
+    "EL-RSMA-B14_R0_Evidence.zip": {
+      "sha256": "54790d606556977b47951c80d1a2fe355202482828361fd0a2bc9bdd17ffab94",
+      "bytes": 24190433,
+      "zip_members": 49,
+      "member_hashes_verified": 48,
+      "manifest_paths": [
+        "SHA256SUMS"
+      ]
+    },
+    "RSMA_Theta_Full_Peer_Audit.zip": {
+      "sha256": "bed44e7e3406cfd3e051c353434b5e894e1fd46f22622bd49c284484c36d6ea7",
+      "bytes": 3186067,
+      "zip_members": 15,
+      "member_hashes_verified": 10,
+      "manifest_paths": [
+        "RSMA_Theta_Full_Peer_Audit/SHA256SUMS"
+      ]
+    },
+    "RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip": {
+      "sha256": "032a185145a8c9aa597cde2c828550d30b062ac0630ed5c1c73b90d2bb6f5da8",
+      "bytes": 3473056,
+      "zip_members": 18,
+      "member_hashes_verified": 17,
+      "manifest_paths": [
+        "SHA256SUMS"
+      ]
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip": {
+      "sha256": "e387a541b4f94297f22aea0f2bc7b27bced0416a8d73acdaa0aca4701d94156b",
+      "bytes": 16246557,
+      "zip_members": 95,
+      "member_hashes_verified": 94,
+      "manifest_paths": [
+        "SHA256SUMS"
+      ],
+      "predecessor_hashes_verified": {
+        "EL-RSMA-B14_R0_Evidence.zip": "54790d606556977b47951c80d1a2fe355202482828361fd0a2bc9bdd17ffab94",
+        "RSMA_Theta_Full_Peer_Audit.zip": "bed44e7e3406cfd3e051c353434b5e894e1fd46f22622bd49c284484c36d6ea7",
+        "RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip": "032a185145a8c9aa597cde2c828550d30b062ac0630ed5c1c73b90d2bb6f5da8",
+        "RSMA_Qwen_Active_Write_Back_Evidence.zip": "10c0f86754e40234ea044ca098a6f0b2f18d0110dd1022ad428401eab2b6661c",
+        "RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip": "e1ff02e83362ed1d30a73b500408ceea55f8685d686d3a65650362c284a08544",
+        "RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip": "e6f8fcd111ea92227296fe950dfd1e064136df5b952c6666f868c70328ff8f40",
+        "RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip": "5fe4cc194bc11cf460c23b2b78fe1dbdc69400b8242d3c2e1e2eb022783aff4c",
+        "EL-RSMA-B13_R0_Evidence.zip": "5c63e269aef402e7e096695dc8499ec0390fbb46e50057f065a1b69fea83def1"
+      }
+    }
+  }
+}
