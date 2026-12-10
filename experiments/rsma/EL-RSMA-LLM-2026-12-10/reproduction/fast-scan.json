@@ -1,0 +1,422 @@
+{
+  "archive_receipts": {
+    "RSMA_Public_Release_Staging.zip": {
+      "sha256": "7340aa8f269b22955933664be50d17175b4ad7017a4dbcd365373005662ed32d",
+      "members": 16
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Full_Peer_Audit.zip": {
+      "sha256": "bed44e7e3406cfd3e051c353434b5e894e1fd46f22622bd49c284484c36d6ea7",
+      "members": 11
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip": {
+      "sha256": "e387a541b4f94297f22aea0f2bc7b27bced0416a8d73acdaa0aca4701d94156b",
+      "members": 95
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/EL-RSMA-B13_R0_Evidence.zip": {
+      "sha256": "5c63e269aef402e7e096695dc8499ec0390fbb46e50057f065a1b69fea83def1",
+      "members": 33
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_Offline_Qualification_Evidence.zip": {
+      "sha256": "715628092868dfc8e5759905a7f594885f8e0d882af0b25e9de9b2122bbefe5b",
+      "members": 9
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/EL-RSMA-B14_R0_Evidence.zip": {
+      "sha256": "54790d606556977b47951c80d1a2fe355202482828361fd0a2bc9bdd17ffab94",
+      "members": 49
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Open_Weights_Behavioral_Smoke.zip": {
+      "sha256": "6cd19c840564f323481e4a97aa66be5a962a0de1079357848f67741e2bdbd688",
+      "members": 31
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip": {
+      "sha256": "032a185145a8c9aa597cde2c828550d30b062ac0630ed5c1c73b90d2bb6f5da8",
+      "members": 18
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip!RSMA_Theta_Full_Peer_Audit.zip": {
+      "sha256": "bed44e7e3406cfd3e051c353434b5e894e1fd46f22622bd49c284484c36d6ea7",
+      "members": 11
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Open_Model_Receiver_Comparison.zip": {
+      "sha256": "2351137b99b1eac70143c3a4bb7a81e227a2d148255244bb9921ea25297afa69",
+      "members": 54
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip": {
+      "sha256": "929ba6a1b9ef75f7e7d94c0f6d2d433017ee2d8f0fba12d35caa6af7c64d7f7f",
+      "members": 194
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip!source-carbon-audit.zip": {
+      "sha256": "1a4366d5323ee14e5346172cfdb2864b6e16cb0a00caaae657ee5c8e25dd1c1b",
+      "members": 91
+    },
+    "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_CAPTURE_001_R1_Evidence.zip": {
+      "sha256": "74cf55b352484c2ebc0ac560186fc7307139654b31b677ed38cd20d05e14e755",
+      "members": 15
+    }
+  },
+  "manifest_checks": [
+    {
+      "zip": "RSMA_Public_Release_Staging.zip",
+      "manifest": "experiments/rsma/EL-RSMA-LLM-2026-12-10/SHA256SUMS",
+      "checked": 10,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Full_Peer_Audit.zip",
+      "manifest": "RSMA_Theta_Full_Peer_Audit/SHA256SUMS",
+      "checked": 10,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip",
+      "manifest": "b14/SHA256SUMS",
+      "checked": 25,
+      "absent": [
+        "C-N_write_receipts.jsonl",
+        "C-O_write_receipts.jsonl",
+        "PREOUTCOME_SHA256SUMS",
+        "REPRODUCE.md",
+        "b13_reference_replay.cjs",
+        "bootstrap_indices.npy",
+        "deviations.log",
+        "directions.npz",
+        "environment.json",
+        "executed_counts.json",
+        "initial_launch_io_failure.json",
+        "initial_launch_io_failure.log",
+        "initial_preoutcome_lock.txt",
+        "lock_inputs.py",
+        "native_equivalence.json",
+        "native_terminal_receipts.jsonl.gz",
+        "output_freeze.json",
+        "prediction_ledger.json",
+        "private_tensor_manifest.json",
+        "run.py",
+        "run_status.json",
+        "runtime.log",
+        "score.log"
+      ],
+      "wrong": [
+        [
+          "score.py",
+          "39e8aa4bc8bd07268c29547f46eaf81508c493e63201d82fed16a309b8885883",
+          "18b2a0a0c714e9a932a8a9e8af077fa4a712e51e5af96050521b74f6a74da635"
+        ]
+      ]
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip",
+      "manifest": "evidence/PRE_RECEIVER_SHA256SUMS",
+      "checked": 13,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip",
+      "manifest": "peer/RSMA_Theta_Full_Peer_Audit/SHA256SUMS",
+      "checked": 10,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip",
+      "manifest": "SHA256SUMS",
+      "checked": 94,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/EL-RSMA-B13_R0_Evidence.zip",
+      "manifest": "SHA256SUMS",
+      "checked": 32,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_Offline_Qualification_Evidence.zip",
+      "manifest": "RSMA_B12_qualification/SHA256SUMS",
+      "checked": 8,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/EL-RSMA-B14_R0_Evidence.zip",
+      "manifest": "PREOUTCOME_SHA256SUMS",
+      "checked": 14,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/EL-RSMA-B14_R0_Evidence.zip",
+      "manifest": "SHA256SUMS",
+      "checked": 48,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Open_Weights_Behavioral_Smoke.zip",
+      "manifest": "RSMA_Open_Weights_Behavioral_Smoke/SHA256SUMS",
+      "checked": 30,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip!RSMA_Theta_Full_Peer_Audit.zip",
+      "manifest": "RSMA_Theta_Full_Peer_Audit/SHA256SUMS",
+      "checked": 10,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip",
+      "manifest": "SHA256SUMS",
+      "checked": 17,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Open_Model_Receiver_Comparison.zip",
+      "manifest": "RSMA_Receiver_Comparison/SHA256SUMS",
+      "checked": 53,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip",
+      "manifest": "SHA256SUMS.txt",
+      "checked": 193,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip!source-carbon-audit.zip",
+      "manifest": "SHA256SUMS.txt",
+      "checked": 90,
+      "absent": [],
+      "wrong": []
+    },
+    {
+      "zip": "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_CAPTURE_001_R1_Evidence.zip",
+      "manifest": "SHA256SUMS",
+      "checked": 14,
+      "absent": [],
+      "wrong": []
+    }
+  ],
+  "dependencies": {
+    "staging manifest -> RSMA_Open_Weights_Behavioral_Smoke.zip": {
+      "sha256": "6cd19c840564f323481e4a97aa66be5a962a0de1079357848f67741e2bdbd688",
+      "status": "exact",
+      "source": "archives/RSMA_Open_Weights_Behavioral_Smoke.zip"
+    },
+    "staging manifest -> RSMA_Open_Model_Receiver_Comparison.zip": {
+      "sha256": "2351137b99b1eac70143c3a4bb7a81e227a2d148255244bb9921ea25297afa69",
+      "status": "exact",
+      "source": "archives/RSMA_Open_Model_Receiver_Comparison.zip"
+    },
+    "staging manifest -> RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip": {
+      "sha256": "929ba6a1b9ef75f7e7d94c0f6d2d433017ee2d8f0fba12d35caa6af7c64d7f7f",
+      "status": "exact",
+      "source": "archives/RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip"
+    },
+    "staging manifest -> RSMA_B12_CAPTURE_001_R1_Evidence.zip": {
+      "sha256": "74cf55b352484c2ebc0ac560186fc7307139654b31b677ed38cd20d05e14e755",
+      "status": "exact",
+      "source": "archives/RSMA_B12_CAPTURE_001_R1_Evidence.zip"
+    },
+    "staging manifest -> RSMA_B12_Offline_Qualification_Evidence.zip": {
+      "sha256": "715628092868dfc8e5759905a7f594885f8e0d882af0b25e9de9b2122bbefe5b",
+      "status": "exact",
+      "source": "archives/RSMA_B12_Offline_Qualification_Evidence.zip"
+    },
+    "staging manifest -> EL-RSMA-B13_R0_Evidence.zip": {
+      "sha256": "5c63e269aef402e7e096695dc8499ec0390fbb46e50057f065a1b69fea83def1",
+      "status": "exact",
+      "source": "archives/EL-RSMA-B13_R0_Evidence.zip"
+    },
+    "EL-RSMA-B13_R0_Evidence.zip -> RSMA_B12_Offline_Qualification_Evidence.zip": {
+      "sha256": "715628092868dfc8e5759905a7f594885f8e0d882af0b25e9de9b2122bbefe5b",
+      "status": "exact",
+      "source": "archives/RSMA_B12_Offline_Qualification_Evidence.zip"
+    },
+    "EL-RSMA-B13_R0_Evidence.zip -> RSMA_B12_CAPTURE_001_R1_Evidence.zip": {
+      "sha256": "74cf55b352484c2ebc0ac560186fc7307139654b31b677ed38cd20d05e14e755",
+      "status": "exact",
+      "source": "archives/RSMA_B12_CAPTURE_001_R1_Evidence.zip"
+    },
+    "EL-RSMA-B13_R0_Evidence.zip -> RSMA_Open_Model_Receiver_Comparison.zip": {
+      "sha256": "2351137b99b1eac70143c3a4bb7a81e227a2d148255244bb9921ea25297afa69",
+      "status": "exact",
+      "source": "archives/RSMA_Open_Model_Receiver_Comparison.zip"
+    },
+    "EL-RSMA-B13_R0_Evidence.zip -> RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip": {
+      "sha256": "5fe4cc194bc11cf460c23b2b78fe1dbdc69400b8242d3c2e1e2eb022783aff4c",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip"
+    },
+    "EL-RSMA-B13_R0_Evidence.zip -> RSMA_Open_Weights_Behavioral_Smoke.zip": {
+      "sha256": "6cd19c840564f323481e4a97aa66be5a962a0de1079357848f67741e2bdbd688",
+      "status": "exact",
+      "source": "archives/RSMA_Open_Weights_Behavioral_Smoke.zip"
+    },
+    "staging manifest -> EL-RSMA-B14_R0_Evidence.zip": {
+      "sha256": "54790d606556977b47951c80d1a2fe355202482828361fd0a2bc9bdd17ffab94",
+      "status": "exact",
+      "source": "archives/EL-RSMA-B14_R0_Evidence.zip"
+    },
+    "staging manifest -> RSMA_Theta_Full_Peer_Audit.zip": {
+      "sha256": "bed44e7e3406cfd3e051c353434b5e894e1fd46f22622bd49c284484c36d6ea7",
+      "status": "exact",
+      "source": "archives/RSMA_Theta_Full_Peer_Audit.zip"
+    },
+    "staging manifest -> RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip": {
+      "sha256": "032a185145a8c9aa597cde2c828550d30b062ac0630ed5c1c73b90d2bb6f5da8",
+      "status": "exact",
+      "source": "archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip"
+    },
+    "staging manifest -> RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip": {
+      "sha256": "e387a541b4f94297f22aea0f2bc7b27bced0416a8d73acdaa0aca4701d94156b",
+      "status": "exact",
+      "source": "archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip"
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip -> EL-RSMA-B14_R0_Evidence.zip": {
+      "sha256": "54790d606556977b47951c80d1a2fe355202482828361fd0a2bc9bdd17ffab94",
+      "status": "exact",
+      "source": "archives/EL-RSMA-B14_R0_Evidence.zip"
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip -> RSMA_Theta_Full_Peer_Audit.zip": {
+      "sha256": "bed44e7e3406cfd3e051c353434b5e894e1fd46f22622bd49c284484c36d6ea7",
+      "status": "exact",
+      "source": "archives/RSMA_Theta_Full_Peer_Audit.zip"
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip -> RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip": {
+      "sha256": "032a185145a8c9aa597cde2c828550d30b062ac0630ed5c1c73b90d2bb6f5da8",
+      "status": "exact",
+      "source": "archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip"
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip -> RSMA_Qwen_Active_Write_Back_Evidence.zip": {
+      "sha256": "10c0f86754e40234ea044ca098a6f0b2f18d0110dd1022ad428401eab2b6661c",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Active_Write_Back_Evidence.zip"
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip -> RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip": {
+      "sha256": "e1ff02e83362ed1d30a73b500408ceea55f8685d686d3a65650362c284a08544",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip"
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip -> RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip": {
+      "sha256": "e6f8fcd111ea92227296fe950dfd1e064136df5b952c6666f868c70328ff8f40",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip"
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip -> RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip": {
+      "sha256": "5fe4cc194bc11cf460c23b2b78fe1dbdc69400b8242d3c2e1e2eb022783aff4c",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip"
+    },
+    "RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip -> EL-RSMA-B13_R0_Evidence.zip": {
+      "sha256": "5c63e269aef402e7e096695dc8499ec0390fbb46e50057f065a1b69fea83def1",
+      "status": "exact",
+      "source": "archives/EL-RSMA-B13_R0_Evidence.zip"
+    },
+    "B14 pinned -> RSMA_Qwen_Active_Write_Back_Evidence.zip": {
+      "sha256": "10c0f86754e40234ea044ca098a6f0b2f18d0110dd1022ad428401eab2b6661c",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Active_Write_Back_Evidence.zip"
+    },
+    "B14 pinned -> RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip": {
+      "sha256": "e1ff02e83362ed1d30a73b500408ceea55f8685d686d3a65650362c284a08544",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip"
+    },
+    "B14 pinned -> RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip": {
+      "sha256": "e6f8fcd111ea92227296fe950dfd1e064136df5b952c6666f868c70328ff8f40",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip"
+    },
+    "B14 pinned -> RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip": {
+      "sha256": "5fe4cc194bc11cf460c23b2b78fe1dbdc69400b8242d3c2e1e2eb022783aff4c",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip"
+    },
+    "B14 pinned -> EL-RSMA-B13_R0_Evidence.zip": {
+      "sha256": "5c63e269aef402e7e096695dc8499ec0390fbb46e50057f065a1b69fea83def1",
+      "status": "exact",
+      "source": "archives/EL-RSMA-B13_R0_Evidence.zip"
+    },
+    "public Qwen manifest -> RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip": {
+      "sha256": "e6f8fcd111ea92227296fe950dfd1e064136df5b952c6666f868c70328ff8f40",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_24_Channel_Funnel_and_Gain_Diagnostic.zip"
+    },
+    "public Qwen manifest -> RSMA_Qwen_Active_Write_Back_Evidence.zip": {
+      "sha256": "10c0f86754e40234ea044ca098a6f0b2f18d0110dd1022ad428401eab2b6661c",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Active_Write_Back_Evidence.zip"
+    },
+    "public Qwen manifest -> RSMA_Qwen_Encoding_Audit.zip": {
+      "sha256": "306045004f022f333310fd152497b2b1f021b4c55ae07dc307a14891e3110e82",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Encoding_Audit.zip"
+    },
+    "public Qwen manifest -> RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip": {
+      "sha256": "e1ff02e83362ed1d30a73b500408ceea55f8685d686d3a65650362c284a08544",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Four_Call_Capacity_Stress_Evidence.zip"
+    },
+    "public Qwen manifest -> RSMA_Qwen_Funnel_Optimization.zip": {
+      "sha256": "2590e94aea750f6c8289edc4c3fa0625071ddb960d36156474b80071b2454c42",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Funnel_Optimization.zip"
+    },
+    "public Qwen manifest -> RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip": {
+      "sha256": "5fe4cc194bc11cf460c23b2b78fe1dbdc69400b8242d3c2e1e2eb022783aff4c",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Game3_Persistent_Memory_Evidence.zip"
+    },
+    "public Qwen manifest -> RSMA_Qwen_Matched_Route_Execution.zip": {
+      "sha256": "3a0435a598a70367d6cf7da5dd5a290ae7bca95048cb92a8bec9b362f19f7007",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Matched_Route_Execution.zip"
+    },
+    "public Qwen manifest -> RSMA_Qwen_Settled_Readout_and_Route_Scoring.zip": {
+      "sha256": "f72d3a0ea4e92feb4a5218f6233823e41acc1545e540a5930ab51c23fcb0f75d",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Qwen_Settled_Readout_and_Route_Scoring.zip"
+    },
+    "public Qwen manifest -> RSMA_Retained_Prefix_Collision_Trace.zip": {
+      "sha256": "d9485b3d68e2726f121300a82b5e279a8b1272e1a609447c02c220fd9fe70257",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Retained_Prefix_Collision_Trace.zip"
+    },
+    "public Qwen manifest -> RSMA_Z2_Newest_First_Handoff_Ablation.zip": {
+      "sha256": "abe57acf546c72f9dc70d37d523521b38baf36d78b2f194912c09f11032b2a5e",
+      "status": "exact",
+      "source": "experiments/rsma/EL-RSMA-QWEN-DIAGNOSTICS-2026-12-04/RSMA_Z2_Newest_First_Handoff_Ablation.zip"
+    }
+  },
+  "scan_findings": {
+    "email": [
+      [
+        "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/EL-RSMA-B13_R0_Evidence.zip!run.py",
+        1
+      ],
+      [
+        "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_Offline_Qualification_Evidence.zip!RSMA_B12_qualification/qualify.py",
+        1
+      ],
+      [
+        "RSMA_Public_Release_Staging.zip!PUBLISH.sh",
+        1
+      ]
+    ],
+    "wave": [
+      [
+        "RSMA_Public_Release_Staging.zip!experiments/rsma/EL-RSMA-LLM-2026-12-10/README.md",
+        1
+      ]
+    ]
+  },
+  "issues": []
+}

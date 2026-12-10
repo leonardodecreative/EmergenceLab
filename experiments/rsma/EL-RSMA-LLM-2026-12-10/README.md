@@ -16,3 +16,5 @@ B13's separately private native snapshot gzip is not in this distribution; repla
 - [B12 capture-only input assembly](capture-inputs/README.md) completes the single missing frozen source dependency. The rest of the original private qualification ZIP stays private.
 - Run `python3 verify_public.py` from this directory for exact published archive dependency checks, including all ten successor ZIPs, the adjacent original Qwen diagnostics, and recomputation of the ten peer/refit scoreboards from their archived outcomes.
 - [Public experiment index](../../../docs/RSMA-LLM-REPRODUCIBILITY.md) describes the distinct replay tiers and the fixed scope.
+
+[Clean-environment execution and public verification receipts](reproduction/README.md) document exactly which computations were rerun and which used archived outcomes.

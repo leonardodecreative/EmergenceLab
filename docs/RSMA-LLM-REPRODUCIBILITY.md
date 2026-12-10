@@ -36,3 +36,5 @@ This research investigates whether an external stateful adaptive mesh can influe
 - The Qwen diagnostics archive directory on the current branch and its immutable predecessor commit contain byte-identical published dependencies. Use each experiment's original README to arrange inputs in an isolated working directory; only path adaptations are appropriate.
 - A checksum confirms bytes, score replay confirms the calculation on saved outcomes, and a fresh pinned execution confirms only the computations it actually repeated. These are separately identified in the verification receipts.
 - No weights, private original B13 terminal snapshot gzip, or private raw historical BF16 tensors are included. Saved hashes remain public. Replaying the pinned code is the route to regenerating those states; receipt-only checks must not be represented as tensor parity.
+
+[Clean-environment reproduction receipts](../experiments/rsma/EL-RSMA-LLM-2026-12-10/reproduction/README.md).
