@@ -1,0 +1,3 @@
+Cloning into '/tmp/rsma-public-anonymous'...
+1ee64921e210df1e143af9f2844649acd0525b4b
+Exact public archive and score receipts match in a fresh anonymous clone.

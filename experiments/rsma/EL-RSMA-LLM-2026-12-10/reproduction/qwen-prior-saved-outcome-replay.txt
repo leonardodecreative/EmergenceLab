@@ -1,0 +1,38 @@
+Python 3.12.16
+zero 0 0 0 0 0.0 [('Based', 240)]
+42_reset 62 0 0 240 1.944958 [('A', 124), ('C', 116)]
+251_reset 66 0 0 240 1.947293 [('A', 204), ('C', 36)]
+777_reset 66 0 0 240 1.934653 [('A', 204), ('C', 36)]
+42_oldest 69 7 0 240 1.978845 [('A', 131), ('C', 65), ('D', 32)]
+251_oldest 73 6 0 240 1.968574 [('A', 132), ('C', 62), ('D', 36)]
+777_oldest 81 9 0 240 1.970981 [('A', 125), ('C', 69), ('D', 40)]
+42_newest 69 7 0 240 1.982005 [('A', 129), ('C', 64), ('D', 34)]
+251_newest 75 8 0 240 1.976689 [('A', 131), ('C', 66), ('D', 33)]
+777_newest 82 9 0 240 1.966178 [('A', 125), ('C', 67), ('D', 39)]
+raw 87 11 1 240 1.854333 [('C', 93), ('A', 85), ('D', 41)]
+Max across-arm norm spread relative to budget: 0.0019183493805312697
+zero 0 0 0 0 0.0 [('Based', 240)]
+42_reset 62 0 0 240 1.936437 [('A', 124), ('C', 116)]
+251_reset 62 0 0 240 1.932966 [('A', 124), ('C', 116)]
+777_reset 62 0 0 240 1.953887 [('A', 124), ('C', 116)]
+42_oldest 73 7 0 240 1.950446 [('A', 125), ('C', 75), ('D', 26)]
+251_oldest 79 7 0 240 1.924404 [('A', 113), ('C', 80), ('D', 34)]
+777_oldest 80 7 0 240 1.91864 [('A', 110), ('C', 75), ('D', 38)]
+42_newest 78 9 0 240 1.944337 [('A', 124), ('C', 73), ('D', 26)]
+251_newest 86 6 0 240 1.923442 [('A', 119), ('C', 73), ('D', 35)]
+777_newest 84 6 0 240 1.886394 [('A', 100), ('C', 84), ('D', 38)]
+bounded 73 0 0 240 1.956078 [('A', 150), ('C', 80), ('D', 10)]
+unbounded 109 14 2 240 1.837708 [('C', 84), ('A', 82), ('D', 56)]
+Max across-arm norm spread relative to budget: 0.0018418794090432939
+TRAIN oldest gain 0.3 {'0.1': {'routes': 280, 'pairs': 14, 'strict': 0, 'valid': 712}, '0.15': {'routes': 297, 'pairs': 22, 'strict': 1, 'valid': 720}, '0.2': {'routes': 304, 'pairs': 25, 'strict': 2, 'valid': 720}, '0.25': {'routes': 311, 'pairs': 27, 'strict': 2, 'valid': 720}, '0.3': {'routes': 311, 'pairs': 31, 'strict': 3, 'valid': 720}}
+TRAIN newest gain 0.25 {'0.1': {'routes': 289, 'pairs': 14, 'strict': 1, 'valid': 706}, '0.15': {'routes': 310, 'pairs': 18, 'strict': 1, 'valid': 720}, '0.2': {'routes': 318, 'pairs': 25, 'strict': 1, 'valid': 720}, '0.25': {'routes': 318, 'pairs': 28, 'strict': 1, 'valid': 720}, '0.3': {'routes': 308, 'pairs': 28, 'strict': 1, 'valid': 720}}
+TEST 42_oldest 0.3 77 10 0 240 2.8084497619699618
+TEST 251_oldest 0.3 86 9 0 240 2.7847327758888354
+TEST 777_oldest 0.3 84 11 1 240 2.774630594646602
+TEST 42_newest 0.25 79 10 0 240 2.410303115704087
+TEST 251_newest 0.25 91 6 0 240 2.390041321937937
+TEST 777_newest 0.25 83 7 0 240 2.351630653321494
+TEST bounded24 0.2 73 0 0 240 1.952353385288202
+TEST full24 0.2 99 16 2 240 1.8099647594466148
+LOCKED BUFFER MAX NORM SPREAD 0.0016926192985245012
+PAIRED CONTRASTS {'full24_minus_fullraw': {'hit': {'delta': -10, 'interval': [-25.0, 5.0]}, 'pair': {'delta': 2, 'interval': [-3.0, 8.0]}, 'layout': {'delta': 0, 'interval': [0.0, 0.0]}}, '42_oldest': {'tuned_minus_locked': {'hit': {'delta': 4, 'interval': [-2.0, 10.0]}, 'pair': {'delta': 3, 'interval': [0.0, 7.0]}, 'layout': {'delta': 0, 'interval': [0.0, 0.0]}}, 'locked_minus_full24': {'hit': {'delta': -26, 'interval': [-45.0, -5.0]}, 'pair': {'delta': -9, 'interval': [-18.0, -1.0]}, 'layout': {'delta': -2, 'interval': [-5.0, 0.0]}}}, '251_oldest': {'tuned_minus_locked': {'hit': {'delta': 7, 'interval': [-2.0, 16.0]}, 'pair': {'delta': 2, 'interval': [0.0, 5.0]}, 'layout': {'delta': 0, 'interval': [0.0, 0.0]}}, 'locked_minus_full24': {'hit': {'delta': -20, 'interval': [-38.0, -2.0]}, 'pair': {'delta': -9, 'interval': [-17.0, -1.0]}, 'layout': {'delta': -2, 'interval': [-5.0, 0.0]}}}, '777_oldest': {'tuned_minus_locked': {'hit': {'delta': 4, 'interval': [-4.0, 12.0]}, 'pair': {'delta': 4, 'interval': [0.0, 9.0]}, 'layout': {'delta': 1, 'interval': [0.0, 3.0]}}, 'locked_minus_full24': {'hit': {'delta': -19, 'interval': [-37.0, -1.0]}, 'pair': {'delta': -9, 'interval': [-16.0, -2.0]}, 'layout': {'delta': -2, 'interval': [-5.0, 0.0]}}}, '42_newest': {'tuned_minus_locked': {'hit': {'delta': 1, 'interval': [-5.0, 7.0]}, 'pair': {'delta': 1, 'interval': [0.0, 3.0]}, 'layout': {'delta': 0, 'interval': [0.0, 0.0]}}, 'locked_minus_full24': {'hit': {'delta': -21, 'interval': [-40.0, -1.0]}, 'pair': {'delta': -7, 'interval': [-15.0, 1.0]}, 'layout': {'delta': -2, 'interval': [-5.0, 0.0]}}}, '251_newest': {'tuned_minus_locked': {'hit': {'delta': 5, 'interval': [1.0, 10.0]}, 'pair': {'delta': 0, 'interval': [0.0, 0.0]}, 'layout': {'delta': 0, 'interval': [0.0, 0.0]}}, 'locked_minus_full24': {'hit': {'delta': -13, 'interval': [-32.0, 6.0]}, 'pair': {'delta': -10, 'interval': [-18.0, -3.0]}, 'layout': {'delta': -2, 'interval': [-5.0, 0.0]}}}, '777_newest': {'tuned_minus_locked': {'hit': {'delta': -1, 'interval': [-7.0, 5.0]}, 'pair': {'delta': 1, 'interval': [0.0, 3.0]}, 'layout': {'delta': 0, 'interval': [0.0, 0.0]}}, 'locked_minus_full24': {'hit': {'delta': -15, 'interval': [-33.0, 2.0]}, 'pair': {'delta': -10, 'interval': [-17.0, -4.0]}, 'layout': {'delta': -2, 'interval': [-5.0, 0.0]}}}}

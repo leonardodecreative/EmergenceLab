@@ -1,0 +1,63 @@
+Authenticated owner and repository write permission confirmed.
+RSMA_Public_Release_Staging.zip: OK
+Cloning into '/tmp/rsma-public-auth-clone'...
+archives/RSMA_Open_Weights_Behavioral_Smoke.zip: OK
+archives/RSMA_Open_Model_Receiver_Comparison.zip: OK
+archives/RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip: OK
+archives/RSMA_B12_CAPTURE_001_R1_Evidence.zip: OK
+archives/RSMA_B12_Offline_Qualification_Evidence.zip: OK
+archives/EL-RSMA-B13_R0_Evidence.zip: OK
+archives/EL-RSMA-B14_R0_Evidence.zip: OK
+archives/RSMA_Theta_Full_Peer_Audit.zip: OK
+archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip: OK
+archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip: OK
+From https://github.com/leonardodecreative/EmergenceLab
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+archives/RSMA_Open_Weights_Behavioral_Smoke.zip: OK
+archives/RSMA_Open_Model_Receiver_Comparison.zip: OK
+archives/RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip: OK
+archives/RSMA_B12_CAPTURE_001_R1_Evidence.zip: OK
+archives/RSMA_B12_Offline_Qualification_Evidence.zip: OK
+archives/EL-RSMA-B13_R0_Evidence.zip: OK
+archives/EL-RSMA-B14_R0_Evidence.zip: OK
+archives/RSMA_Theta_Full_Peer_Audit.zip: OK
+archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip: OK
+archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip: OK
+ experiments/rsma/EL-RSMA-LLM-2026-12-10/README.md  |  12 +++
+ experiments/rsma/EL-RSMA-LLM-2026-12-10/SHA256SUMS |  10 ++
+ .../archive-verification.json                      | 112 +++++++++++++++++++++
+ .../archives/EL-RSMA-B13_R0_Evidence.zip           | Bin 0 -> 9977694 bytes
+ .../archives/EL-RSMA-B14_R0_Evidence.zip           | Bin 0 -> 24190433 bytes
+ ..._B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip | Bin 0 -> 284553 bytes
+ .../archives/RSMA_B12_CAPTURE_001_R1_Evidence.zip  | Bin 0 -> 938040 bytes
+ .../RSMA_B12_Offline_Qualification_Evidence.zip    | Bin 0 -> 301733 bytes
+ .../RSMA_Open_Model_Receiver_Comparison.zip        | Bin 0 -> 211534 bytes
+ .../RSMA_Open_Weights_Behavioral_Smoke.zip         | Bin 0 -> 54039 bytes
+ .../archives/RSMA_Theta_Full_Peer_Audit.zip        | Bin 0 -> 3186067 bytes
+ ...Peer_Coupled_Adapter_Qualification_Evidence.zip | Bin 0 -> 16246557 bytes
+ .../RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip | Bin 0 -> 3473056 bytes
+ .../peer-score-verification.json                   |  67 ++++++++++++
+ .../EL-RSMA-LLM-2026-12-10/verify_peer_receipts.py |  28 ++++++
+ 15 files changed, 229 insertions(+)
+[main a56c87a] Publish frozen RSMA–LLM successor evidence and reproduction receipts
+ 15 files changed, 229 insertions(+)
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/README.md
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/SHA256SUMS
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archive-verification.json
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/EL-RSMA-B13_R0_Evidence.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/EL-RSMA-B14_R0_Evidence.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_2048_qwen25_qwen35_oss_carbon_Evidence.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_CAPTURE_001_R1_Evidence.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_B12_Offline_Qualification_Evidence.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Open_Model_Receiver_Comparison.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Open_Weights_Behavioral_Smoke.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Full_Peer_Audit.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupled_Adapter_Qualification_Evidence.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/archives/RSMA_Theta_Peer_Coupling_Receiver_Evidence.zip
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/peer-score-verification.json
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/verify_peer_receipts.py
+To https://github.com/leonardodecreative/EmergenceLab.git
+   dee4bc9..a56c87a  main -> main
+
+Published successor commit: a56c87a8904adfa6553664fd40e83b4e193625b5

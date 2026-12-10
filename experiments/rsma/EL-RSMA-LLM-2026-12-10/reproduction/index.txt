@@ -1,0 +1,18 @@
+ docs/RSMA-LLM-REPRODUCIBILITY.md                   |  21 ++++-
+ experiments/rsma/EL-RSMA-LLM-2026-12-10/README.md  |   6 ++
+ .../capture-inputs/README.md                       |  15 +++
+ .../capture-inputs/SHA256SUMS                      |   1 +
+ .../EL-RSMA-LLM-2026-12-10/capture-inputs/run.py   | 102 +++++++++++++++++++++
+ .../public-byte-verification.json                  |  97 ++++++++++++++++++++
+ .../rsma/EL-RSMA-LLM-2026-12-10/verify_public.py   |  60 ++++++++++++
+ 7 files changed, 300 insertions(+), 2 deletions(-)
+[main 1ee6492] Complete public RSMA reproducibility index and exact capture dependency
+ 7 files changed, 300 insertions(+), 2 deletions(-)
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/capture-inputs/README.md
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/capture-inputs/SHA256SUMS
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/capture-inputs/run.py
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/public-byte-verification.json
+ create mode 100644 experiments/rsma/EL-RSMA-LLM-2026-12-10/verify_public.py
+To https://github.com/leonardodecreative/EmergenceLab.git
+   a56c87a..1ee6492  main -> main
+1ee64921e210df1e143af9f2844649acd0525b4b
