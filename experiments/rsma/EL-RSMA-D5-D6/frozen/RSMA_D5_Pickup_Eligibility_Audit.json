@@ -1,0 +1,123 @@
+[
+  {
+    "seed": 42,
+    "mode": "peer_off_retained",
+    "pickups": 120,
+    "old_trace_picked": 120,
+    "fresh_eligible_at_pickup": 120,
+    "post_update_tick_6": 60,
+    "post_update_tick_7": 60,
+    "example": {
+      "case": 60,
+      "node": "Q",
+      "pickup_tick": 14,
+      "selected_trace": "Y41",
+      "selected_admitted_tick": 1,
+      "eligible_fresh_traces_and_admission_ticks": {
+        "Y477": 9,
+        "Y529": 10
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "mode": "peer_on_retained",
+    "pickups": 120,
+    "old_trace_picked": 120,
+    "fresh_eligible_at_pickup": 120,
+    "post_update_tick_6": 60,
+    "post_update_tick_7": 60,
+    "example": {
+      "case": 60,
+      "node": "Q",
+      "pickup_tick": 14,
+      "selected_trace": "Y223",
+      "selected_admitted_tick": 4,
+      "eligible_fresh_traces_and_admission_ticks": {
+        "Y585": 9,
+        "Y647": 10,
+        "Y648": 10
+      }
+    }
+  },
+  {
+    "seed": 251,
+    "mode": "peer_off_retained",
+    "pickups": 120,
+    "old_trace_picked": 120,
+    "fresh_eligible_at_pickup": 120,
+    "post_update_tick_6": 60,
+    "post_update_tick_7": 60,
+    "example": {
+      "case": 60,
+      "node": "T",
+      "pickup_tick": 14,
+      "selected_trace": "Y44",
+      "selected_admitted_tick": 1,
+      "eligible_fresh_traces_and_admission_ticks": {
+        "Y484": 9,
+        "Y536": 10
+      }
+    }
+  },
+  {
+    "seed": 251,
+    "mode": "peer_on_retained",
+    "pickups": 120,
+    "old_trace_picked": 120,
+    "fresh_eligible_at_pickup": 120,
+    "post_update_tick_6": 60,
+    "post_update_tick_7": 60,
+    "example": {
+      "case": 60,
+      "node": "T",
+      "pickup_tick": 14,
+      "selected_trace": "Y488",
+      "selected_admitted_tick": 7,
+      "eligible_fresh_traces_and_admission_ticks": {
+        "Y618": 9,
+        "Y619": 9,
+        "Y684": 10,
+        "Y685": 10
+      }
+    }
+  },
+  {
+    "seed": 777,
+    "mode": "peer_off_retained",
+    "pickups": 120,
+    "old_trace_picked": 120,
+    "fresh_eligible_at_pickup": 120,
+    "post_update_tick_5": 60,
+    "post_update_tick_6": 60,
+    "example": {
+      "case": 60,
+      "node": "H",
+      "pickup_tick": 13,
+      "selected_trace": "Y32",
+      "selected_admitted_tick": 1,
+      "eligible_fresh_traces_and_admission_ticks": {
+        "Y469": 9
+      }
+    }
+  },
+  {
+    "seed": 777,
+    "mode": "peer_on_retained",
+    "pickups": 120,
+    "old_trace_picked": 120,
+    "fresh_eligible_at_pickup": 120,
+    "post_update_tick_5": 60,
+    "post_update_tick_6": 60,
+    "example": {
+      "case": 60,
+      "node": "H",
+      "pickup_tick": 13,
+      "selected_trace": "Y32",
+      "selected_admitted_tick": 1,
+      "eligible_fresh_traces_and_admission_ticks": {
+        "Y612": 9
+      }
+    }
+  }
+]

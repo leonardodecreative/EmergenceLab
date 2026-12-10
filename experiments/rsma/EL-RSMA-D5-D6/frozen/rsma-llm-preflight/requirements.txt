@@ -1,0 +1,5 @@
+# Install CPU torch from https://download.pytorch.org/whl/cpu first.
+torch==2.6.0
+transformers==4.51.3
+numpy==2.2.6
+accelerate==1.6.0

@@ -1,0 +1,7 @@
+{
+  "commit": "c697c36e2236ba17916af2213ad120319df39f1d",
+  "source": "source/cockpit-one.html",
+  "source_sha256": "315f1ea57b6355512d8ee52e86e0f85f110dd23ddfeadb2550dd4de5ad6ffe0d",
+  "extraction": "script start through immediately before const observationSchemas; append exports only",
+  "core_sha256": "05f58ec5d327e10b8c89827d451f953dff0b79d9b248c41a37bd2985dab94eee"
+}

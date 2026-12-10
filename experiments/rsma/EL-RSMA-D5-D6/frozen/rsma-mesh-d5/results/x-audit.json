@@ -1,0 +1,122 @@
+{
+  "42_peer_on_retained_primary": {
+    "total": 180,
+    "baseline_admitted": 180,
+    "pickup_baseline": 120
+  },
+  "42_peer_on_retained_secondary": {
+    "total": 300,
+    "baseline_admitted": 300,
+    "pickup_baseline": 120
+  },
+  "42_peer_on_reset_primary": {
+    "pickup_update": 900,
+    "total": 720,
+    "update_admitted": 720
+  },
+  "42_peer_on_reset_secondary": {
+    "pickup_update": 900,
+    "total": 900,
+    "update_admitted": 900
+  },
+  "42_peer_off_retained_primary": {
+    "total": 180,
+    "baseline_admitted": 180,
+    "pickup_baseline": 120
+  },
+  "42_peer_off_retained_secondary": {
+    "total": 300,
+    "baseline_admitted": 300,
+    "pickup_baseline": 120
+  },
+  "42_peer_off_reset_primary": {
+    "pickup_update": 900,
+    "total": 720,
+    "update_admitted": 720
+  },
+  "42_peer_off_reset_secondary": {
+    "pickup_update": 900,
+    "total": 900,
+    "update_admitted": 900
+  },
+  "251_peer_on_retained_primary": {
+    "total": 81,
+    "baseline_admitted": 81,
+    "pickup_baseline": 120
+  },
+  "251_peer_on_retained_secondary": {
+    "total": 201,
+    "baseline_admitted": 201,
+    "pickup_baseline": 120
+  },
+  "251_peer_on_reset_primary": {
+    "pickup_update": 900,
+    "total": 840,
+    "update_admitted": 840
+  },
+  "251_peer_on_reset_secondary": {
+    "pickup_update": 900,
+    "total": 900,
+    "update_admitted": 900
+  },
+  "251_peer_off_retained_primary": {
+    "total": 60,
+    "baseline_admitted": 60,
+    "pickup_baseline": 120
+  },
+  "251_peer_off_retained_secondary": {
+    "total": 180,
+    "baseline_admitted": 180,
+    "pickup_baseline": 120
+  },
+  "251_peer_off_reset_primary": {
+    "pickup_update": 900,
+    "total": 840,
+    "update_admitted": 840
+  },
+  "251_peer_off_reset_secondary": {
+    "pickup_update": 900,
+    "total": 900,
+    "update_admitted": 900
+  },
+  "777_peer_on_retained_primary": {
+    "total": 180,
+    "baseline_admitted": 180,
+    "pickup_baseline": 120
+  },
+  "777_peer_on_retained_secondary": {
+    "total": 240,
+    "baseline_admitted": 240,
+    "pickup_baseline": 120
+  },
+  "777_peer_on_reset_primary": {
+    "pickup_update": 960,
+    "total": 840,
+    "update_admitted": 840
+  },
+  "777_peer_on_reset_secondary": {
+    "pickup_update": 960,
+    "total": 960,
+    "update_admitted": 960
+  },
+  "777_peer_off_retained_primary": {
+    "total": 180,
+    "baseline_admitted": 180,
+    "pickup_baseline": 120
+  },
+  "777_peer_off_retained_secondary": {
+    "total": 240,
+    "baseline_admitted": 240,
+    "pickup_baseline": 120
+  },
+  "777_peer_off_reset_primary": {
+    "pickup_update": 960,
+    "total": 840,
+    "update_admitted": 840
+  },
+  "777_peer_off_reset_secondary": {
+    "pickup_update": 960,
+    "total": 960,
+    "update_admitted": 960
+  }
+}

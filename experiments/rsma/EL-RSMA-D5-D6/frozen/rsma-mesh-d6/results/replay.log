@@ -1,0 +1,12 @@
+42 peer_on oldest {'Y': (45, 9), 'X': (20, 4), 'X_state': (20, 5), 'combined': (38, 2)} fresh pickups=0 fresh X=0
+42 peer_on newest {'Y': (45, 9), 'X': (20, 4), 'X_state': (20, 5), 'combined': (38, 2)} fresh pickups=120 fresh X=0
+42 peer_off oldest {'Y': (45, 7), 'X': (20, 0), 'X_state': (20, 4), 'combined': (47, 9)} fresh pickups=0 fresh X=0
+42 peer_off newest {'Y': (45, 7), 'X': (20, 0), 'X_state': (20, 5), 'combined': (47, 9)} fresh pickups=120 fresh X=0
+251 peer_on oldest {'Y': (43, 5), 'X': (20, 2), 'X_state': (20, 0), 'combined': (45, 6)} fresh pickups=0 fresh X=0
+251 peer_on newest {'Y': (43, 5), 'X': (20, 2), 'X_state': (20, 0), 'combined': (45, 6)} fresh pickups=120 fresh X=0
+251 peer_off oldest {'Y': (45, 7), 'X': (20, 1), 'X_state': (20, 2), 'combined': (46, 8)} fresh pickups=0 fresh X=0
+251 peer_off newest {'Y': (45, 7), 'X': (20, 1), 'X_state': (20, 2), 'combined': (46, 8)} fresh pickups=120 fresh X=0
+777 peer_on oldest {'Y': (42, 5), 'X': (20, 2), 'X_state': (20, 3), 'combined': (44, 7)} fresh pickups=0 fresh X=0
+777 peer_on newest {'Y': (42, 5), 'X': (41, 6), 'X_state': (39, 5), 'combined': (45, 7)} fresh pickups=120 fresh X=60
+777 peer_off oldest {'Y': (45, 7), 'X': (20, 2), 'X_state': (20, 3), 'combined': (42, 6)} fresh pickups=0 fresh X=0
+777 peer_off newest {'Y': (45, 7), 'X': (41, 6), 'X_state': (39, 5), 'combined': (46, 8)} fresh pickups=120 fresh X=60
