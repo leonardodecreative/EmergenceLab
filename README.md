@@ -2,6 +2,10 @@
 
 Experimental research into adaptive, history-dependent, self-organizing node systems.
 
+## RSMA–LLM proof of concept — December 10, 2026
+
+The original proof-of-concept objective has been closed as successful by the head architect. Begin with the [RSMA–LLM research and reproducibility index](./docs/RSMA-LLM-REPRODUCIBILITY.md) for the evidence chain, immutable experiment links, reproduction instructions and limits of the demonstrated active-inference capability. Publication of later evidence and fresh clean-environment reproduction remain separate tasks.
+
 > **New to Emergence Lab?** Start with the [public research update](./docs/PUBLIC-RESEARCH-UPDATE-2026-10-26.md) for findings and limitations, and the [architecture and provenance record](./docs/provenance/2026-09-03/PROVENANCE_RECORD.md) for the proposed node structure and historical lineage. The browser simulator and visual interfaces are research and demonstration artifacts; see their documented limitations before drawing conclusions about current mechanisms.
 
 ## Canonical node architecture
