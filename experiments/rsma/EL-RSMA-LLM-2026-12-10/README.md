@@ -10,3 +10,9 @@ Follow the original README/protocol/reproduction files within each unmodified ZI
 
 ### Outstanding dependencies (explicit)
 B13's separately private native snapshot gzip is not in this distribution; replay generates snapshots and the archive contains their hash. B14 and the peer refit retain raw BF16 forward arrays privately; the public ZIPs contain hashes and recorded predictions, but verifying these tensors requires regenerating them on the pinned Linux x86-64 CPU runtime (or separately obtaining the original tensors). The peer package's embedded B14 directory is a reference extract, not a substitute for the complete B14 archive. Use the original B14 directions.npz for full output verification. Some historical scripts use runner-specific absolute paths; adapt only file paths in a separate reproduction copy and record the diff. Do not modify frozen mechanics. Full fresh inference parity remains unverified in the publication workspace. No hosted receiver API parity claim is made.
+
+## Public dependency assembly
+
+- [B12 capture-only input assembly](capture-inputs/README.md) completes the single missing frozen source dependency. The rest of the original private qualification ZIP stays private.
+- Run `python3 verify_public.py` from this directory for exact published archive dependency checks, including all ten successor ZIPs, the adjacent original Qwen diagnostics, and recomputation of the ten peer/refit scoreboards from their archived outcomes.
+- [Public experiment index](../../../docs/RSMA-LLM-REPRODUCIBILITY.md) describes the distinct replay tiers and the fixed scope.
