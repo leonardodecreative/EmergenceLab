@@ -1,0 +1,7 @@
+{
+  "smol": {
+    "repo": "Irfanuruchi/SmolLM2-1.7B-Instruct-MLX-4bit",
+    "revision": "8804903a4d9dc29fd7edf893168988760f4e73a6",
+    "path": "./model"
+  }
+}
