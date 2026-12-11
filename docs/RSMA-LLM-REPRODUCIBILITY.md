@@ -38,3 +38,7 @@ This research investigates whether an external stateful adaptive mesh can influe
 - No weights, private original B13 terminal snapshot gzip, or private raw historical BF16 tensors are included. Saved hashes remain public. Replaying the pinned code is the route to regenerating those states; receipt-only checks must not be represented as tensor parity.
 
 [Clean-environment reproduction receipts](../experiments/rsma/EL-RSMA-LLM-2026-12-10/reproduction/README.md).
+
+## December 11 conversational matched-state replay
+
+[Grass-color replay: findings, controls, and verification boundary](../experiments/rsma/EL-RSMA-GRASS-STATE-REPLAY-2026-12-11/README.md). A frozen SmolLM2 1.7B MLX host was tested with OFF, reset, and five retained RSMA states under matched input tokens. With the original transcript present, states 4 and 5 changed the expressed judgment about seasonal grass browning from atypical to normal for many grasses, while OFF/reset and states 1–3 did not. No arm explicitly owned the contradiction; no independent-prompt arm changed that judgment. This is a bounded semantic-influence observation, not a generalized self-correction claim. The public summary records the verified original archive hash; the binary archive and exact V2 fresh-replay prerequisites are not yet attached.
